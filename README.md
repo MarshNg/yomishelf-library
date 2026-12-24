@@ -2,7 +2,7 @@
 
 The free books of YomiShelf, a reading add-on for Anki that works with [YomiLens](https://ankiweb.net/shared/info/1807906393).
 
-You don't need to download anything here. In YomiShelf, open **Library > Explore** and click a book: YomiShelf takes that one book out of `yomishelf-books-5.zip`. To use the books in another reader, download the zip file: it holds 247 EPUB files.
+You don't need to download anything here. In YomiShelf, open **Library > Explore** and click a book: YomiShelf takes that one book out of `yomishelf-books-6.zip`. To use the books in another reader, download the zip file: it holds 247 EPUB files.
 
 - 66 Japanese books, about JLPT N5 to N1
 - 88 Chinese books, about HSK 1 to 6+, and classics
@@ -21,7 +21,7 @@ The last page of each book names its author, translator, illustrator, source and
 
 ## For developers
 
-The add-on reads single books with HTTP Range requests and checks them by SHA-256. A published pack never changes; new books come in a pack with a new number. `yomishelf-books-2.zip`, `yomishelf-books-3.zip` and `yomishelf-books-4.zip` stay for earlier versions of the add-on.
+The add-on reads single books with HTTP Range requests and checks them by SHA-256. A published pack never changes; new books come in a pack with a new number. `yomishelf-books-2.zip`, `yomishelf-books-3.zip`, `yomishelf-books-4.zip` and `yomishelf-books-5.zip` stay for earlier versions of the add-on.
 
 ## Paintings on the covers of the 25 classics
 
@@ -52,3 +52,30 @@ Public domain in the United States; the files come from the cover sources of [St
 - The Wind in the Willows: John Constable, The Grove, Hampstead, about 1821
 - The Railway Children: Claude Monet, La Gare Saint-Lazare, 1877
 - Anne of Green Gables: Jacob Maris, A Girl with Flowers on the Grass, 1878
+
+## Paintings on the covers of the 正見網 (Zhengjian.org) books
+
+Chinese paintings in the National Museum of Asian Art, Smithsonian Institution ([Open Access](https://www.si.edu/openaccess), CC0), cropped and brightened. Type: LXGW WenKai TC (OFL).
+
+- 童话（一）: F1911.161f, Children playing in a garden, Ming dynasty
+- 童话（二）: F1909.248d, Three children playing on a garden terrace, Ming dynasty
+- 童话（三）: F1916.66, Two boys playing with the puppet of a lion, Ming dynasty
+- 梅朵朵童話: F1916.478, Birds, plum blossoms, and bamboo in winter, Ming dynasty
+- 神仙故事（一）: F1909.397, The palaces and gate towers of Penglai, 1683
+- 神仙故事（二）: F1908.170, The Peach Festival of the Queen Mother of the West, 17th-18th century
+- 神仙故事（三）: F1913.1, Landscape with Daoist immortals in the mountains, 17th century
+- 佛家故事（一）: F1917.129, Bodhisattva Avalokiteshvara (Guanyin) with vase and willow twig, Ming dynasty
+- 佛家故事（二）: F1907.139, The Rock Bridge at Mount Tiantai, 1178
+- 道家修煉故事（一）: F1911.295, Discussing the Dao in the shade of pines, 14th century
+- 道家修煉故事（二）: F1916.114, Zhongli Quan seeking the Dao, 15th century
+- 古代詩人的修煉故事: F1916.79, Riding through snow in search of plum blossoms, 17th century
+- 歷史故事（一）: F1917.332, Xin Pi tugging the emperor’s robe, 14th century
+- 歷史故事（二）: F1911.259, Duke Wen of Jin recovering his state, Ming dynasty
+- 歷史故事（三）: F1911.155c, Palace by a lake and distant hills, 16th-17th century
+- 民間傳說（一）: F1909.244a, The Goddess Chang’e in the Lunar Palace, Qing dynasty
+- 民間傳說（二）: F1915.1, Spring festival on the river, 18th century
+- 民間傳說（三）: F1911.161g, A soft-drink peddler and customers, 17th century
+- 成語故事（一）: F1909.235, Conversing beside the Hao River, 16th century
+- 成語故事（二）: F1909.248e, Playing the zither under pine trees, Ming dynasty
+- 修煉小故事: F1909.245u, Pure sanctuary with pine grown stairs, 15th-16th century
+- 中英對照故事選: F1919.155, Young woman reading a book of poems, 16th-17th century
