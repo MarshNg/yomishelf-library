@@ -2,7 +2,7 @@
 
 The free books of YomiShelf, a reading add-on for Anki that works with [YomiLens](https://ankiweb.net/shared/info/1807906393).
 
-You don't need to download anything here. In YomiShelf, open **Library > Free Books** and click a book: YomiShelf takes that one book out of `yomishelf-books-1.zip`. To use the books in another reader, download the zip file: it holds 154 EPUB files.
+You don't need to download anything here. In YomiShelf, open **Library > Free Books** and click a book: YomiShelf takes that one book out of `yomishelf-books-2.zip`. To use the books in another reader, download the zip file: it holds 154 EPUB files.
 
 - 66 Japanese books, about JLPT N5 to N1
 - 88 Chinese books, about HSK 1 to 6+, and classics
